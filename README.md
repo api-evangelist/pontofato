@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Brazilian address/location-intelligence API mapping CEP (postal code) or address to IBGE CNEFE census points with latitude/longitude, joined with Receita Federal business establishments. Offers proximity/radius search, full-text street search, and companies-at-location lookups. Agent-first provider with a hosted MCP server and llms.txt.
+PontoFato provides a comprehensive Brazilian address and location intelligence platform that maps postal codes (CEP) and full addresses to official IBGE CNEFE census points, delivering precise latitude and longitude coordinates. It enriches data with Receita Federal business establishment information, enabling proximity and radius searches, full‑text street queries, and detailed company‑at‑location lookups. The service is agent‑first, offering a hosted MCP server and publishes its API catalog via llms.txt, supporting developers in building location‑aware applications across public and private sectors.
 
 **Areas:** Brazilian CEP · address geocoding · IBGE CNEFE · Geospatial · latitude/longitude · CNPJ · Receita Federal · Business Registry · Location Intelligence · proximity search · radius search · Open Government Data
 
@@ -72,7 +72,7 @@ Brazilian address/location-intelligence API mapping CEP (postal code) or address
 
 Everything profiled for PontoFato is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/pontofato/](https://apis.io/providers/pontofato/)** — or go straight to one of the APIs or properties below.
 
-### APIs (16)
+### APIs (36)
 
 - [PontoFato Apis.json API](https://apis.io/apis/pontofato/pontofato-apis-json-api/) — The Apis.json API from PontoFato — 1 operation(s) for apis.json.
 - [PontoFato Buscar API](https://apis.io/apis/pontofato/pontofato-buscar-api/) — The Buscar API from PontoFato — 1 operation(s) for buscar.
@@ -90,6 +90,26 @@ Everything profiled for PontoFato is published on APIs.io rather than in this re
 - [PontoFato Raio API](https://apis.io/apis/pontofato/pontofato-raio-api/) — The Raio API from PontoFato — 1 operation(s) for raio.
 - [PontoFato Vizinhanca API](https://apis.io/apis/pontofato/pontofato-vizinhanca-api/) — The Vizinhanca API from PontoFato — 1 operation(s) for vizinhanca.
 - [PontoFato .well Known API](https://apis.io/apis/pontofato/pontofato-well-known-api/) — The .well Known API from PontoFato — 1 operation(s) for .well known.
+- [PontoFato Account API](https://apis.io/apis/pontofato/pontofato-account-api/) — The Account API from PontoFato — 10 operation(s) for account.
+- [PontoFato Acesso API](https://apis.io/apis/pontofato/pontofato-acesso-api/) — The Acesso API from PontoFato — 1 operation(s) for acesso.
+- [PontoFato Agent.json API](https://apis.io/apis/pontofato/pontofato-agent-json-api/) — The Agent.json API from PontoFato — 1 operation(s) for agent.json.
+- [PontoFato Auth API](https://apis.io/apis/pontofato/pontofato-auth-api/) — The Auth API from PontoFato — 8 operation(s) for auth.
+- [PontoFato Billing API](https://apis.io/apis/pontofato/pontofato-billing-api/) — The Billing API from PontoFato — 1 operation(s) for billing.
+- [PontoFato Consulta API](https://apis.io/apis/pontofato/pontofato-consulta-api/) — The Consulta API from PontoFato — 7 operation(s) for consulta.
+- [PontoFato Enderecos API](https://apis.io/apis/pontofato/pontofato-enderecos-api/) — The Enderecos API from PontoFato — 1 operation(s) for enderecos.
+- [PontoFato Erro Cliente API](https://apis.io/apis/pontofato/pontofato-erro-cliente-api/) — The Erro Cliente API from PontoFato — 1 operation(s) for erro cliente.
+- [PontoFato Funil API](https://apis.io/apis/pontofato/pontofato-funil-api/) — The Funil API from PontoFato — 3 operation(s) for funil.
+- [PontoFato Me API](https://apis.io/apis/pontofato/pontofato-me-api/) — The Me API from PontoFato — 1 operation(s) for me.
+- [PontoFato Pagamento API](https://apis.io/apis/pontofato/pontofato-pagamento-api/) — The Pagamento API from PontoFato — 1 operation(s) for pagamento.
+- [PontoFato Partners API](https://apis.io/apis/pontofato/pontofato-partners-api/) — The Partners API from PontoFato — 1 operation(s) for partners.
+- [PontoFato Pontos API](https://apis.io/apis/pontofato/pontofato-pontos-api/) — The Pontos API from PontoFato — 1 operation(s) for pontos.
+- [PontoFato Pricing API](https://apis.io/apis/pontofato/pontofato-pricing-api/) — The Pricing API from PontoFato — 1 operation(s) for pricing.
+- [PontoFato Realtime API](https://apis.io/apis/pontofato/pontofato-realtime-api/) — The Realtime API from PontoFato — 1 operation(s) for realtime.
+- [PontoFato Relatorio API](https://apis.io/apis/pontofato/pontofato-relatorio-api/) — The Relatorio API from PontoFato — 3 operation(s) for relatorio.
+- [PontoFato Sugerir API](https://apis.io/apis/pontofato/pontofato-sugerir-api/) — The Sugerir API from PontoFato — 1 operation(s) for sugerir.
+- [PontoFato Visit API](https://apis.io/apis/pontofato/pontofato-visit-api/) — The Visit API from PontoFato — 1 operation(s) for visit.
+- [PontoFato Vitrine API](https://apis.io/apis/pontofato/pontofato-vitrine-api/) — The Vitrine API from PontoFato — 4 operation(s) for vitrine.
+- [PontoFato X402 API](https://apis.io/apis/pontofato/pontofato-x402-api/) — The X402 API from PontoFato — 1 operation(s) for x402.
 
 ### Published properties
 
@@ -105,33 +125,67 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Pontofato Agentic Access](https://apis.io/agentic-access/pontofato/pontofato-agentic-access/)
+- [PontoFato Agentic Access](https://apis.io/agentic-access/pontofato/pontofato-agentic-access/)
 
-#### Overlays (1)
+#### JSON Schema (10)
+
+The data models the API reads and writes.
+
+- [Cep](https://apis.io/schemas/pontofato/pontofato-cep/)
+- [Empresas](https://apis.io/schemas/pontofato/pontofato-empresas/)
+- [Local](https://apis.io/schemas/pontofato/pontofato-local/)
+- [Metricas](https://apis.io/schemas/pontofato/pontofato-metricas/)
+- [PaginaPonto](https://apis.io/schemas/pontofato/pontofato-pagina-ponto/)
+- [Proximo](https://apis.io/schemas/pontofato/pontofato-proximo/)
+- [Raio](https://apis.io/schemas/pontofato/pontofato-raio/)
+- [Saude](https://apis.io/schemas/pontofato/pontofato-saude/)
+- [Unidades](https://apis.io/schemas/pontofato/pontofato-unidades/)
+- [Vizinhanca](https://apis.io/schemas/pontofato/pontofato-vizinhanca/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Pontofato Context](https://apis.io/jsonld/pontofato/pontofato-context/)
+
+#### Overlays (2)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Pontofato Openapi Overlay](https://apis.io/overlays/pontofato/pontofato-openapi-overlay/)
+- [PontoFato Credito Api Certification Overlay](https://apis.io/overlays/pontofato/pontofato-credito-api-certification-overlay/)
+- [PontoFato Openapi Overlay](https://apis.io/overlays/pontofato/pontofato-openapi-overlay/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PontoFato API Rules](https://apis.io/rules/pontofato/pontofato-rules/)
 
 #### Security (3)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Pontofato Authentication](https://apis.io/security/pontofato/pontofato-authentication/)
-- [Pontofato Domain Security](https://apis.io/security/pontofato/pontofato-domain-security/)
-- [Pontofato Vulnerability Disclosure](https://apis.io/security/pontofato/pontofato-vulnerability-disclosure/)
+- [PontoFato Authentication](https://apis.io/security/pontofato/pontofato-authentication/)
+- [PontoFato Domain Security](https://apis.io/security/pontofato/pontofato-domain-security/)
+- [PontoFato Vulnerability Disclosure](https://apis.io/security/pontofato/pontofato-vulnerability-disclosure/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Pontofato Plans Pricing](https://apis.io/plans/pontofato/pontofato-plans-pricing/)
+- [PontoFato Plans Pricing](https://apis.io/plans/pontofato/pontofato-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Pontofato Rate Limits](https://apis.io/rate-limits/pontofato/pontofato-rate-limits/)
+- [PontoFato Rate Limits](https://apis.io/rate-limits/pontofato/pontofato-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [PontoFato Finops](https://apis.io/finops/pontofato/pontofato-finops/)
 
 ## Where to find this API
 
@@ -139,11 +193,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://pontofato.com/)
 - [Getting started](https://pontofato.com/#agentes)
+- [API reference](https://pontofato.com/developers)
 - [Pricing](https://pontofato.com/#precos)
 - [Support](https://pontofato.com/#contato)
 - [Security](https://pontofato.com/.well-known/security.txt)
 - [Terms of service](https://pontofato.com/termos)
 - [Privacy policy](https://pontofato.com/privacidade)
+- [Status](https://pontofato.com/status)
 
 ## API Evangelist rating
 
